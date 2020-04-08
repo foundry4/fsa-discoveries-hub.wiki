@@ -1,10 +1,8 @@
-Welcome to the fsa-discoveries-hub wiki!
+Welcome to the fsa-discoveries-hub wiki! 
 
-This wiki contains all the key information and artefacts relating to the discoveries that Notbinary have undertaken for the Food Standards Agency from June 2019 onwards. 
+This wiki is designed to be a 'home page' to all the discoveries conducted by Notbinary for the Food Standards Agency from June 2019 onwards. It's designed to make it easy for the reader to navigate across different discoveries, depending on what you are looking for. 
 
-This 'hub' essentially acts as a 'home page' to all the discoveries. It's designed to make it easy for the reader to navigate across different discoveries, depending on what you are looking for. 
-
-You can also access the User Research Catalogue - this a single point of reference for all the user research undertaken to date.
+You can also access the [User Research Catalogue](https://docs.google.com/spreadsheets/d/1Dm5gkSQ95VRol1tnRvwu6xMSeU-uet44eKXMYL-HSts/edit#gid=0) - this a single point of reference for all the user research undertaken to date.
 
 ## List of discoveries
 
