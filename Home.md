@@ -23,5 +23,24 @@ Title | Description of service | Aim of discovery
 [Safer Food, Better Business (SFBB)](https://github.com/notbinary/fsa-sfbb/wiki) | The FSA provide information on food safety management procedures and food hygiene regulations for small businesses | The primary goal (and scope) of the discovery is to determine a) how the SFBB service is performing, b) the user experience; and c) the viability of how technology could enable improvements to 
 [Scientific Advisory Committees (SAC) Website Redevelopment](https://drive.google.com/drive/u/1/folders/1JaJR9bDPPpgK-uCMfs61BwKy9brJG1wF) | The FSA manages a number of microsites for the Scientific Advisory Committees (SAC) and they plan on building a new microsite for the Joint Expert Groups (JEG) | These sites are built on outdated technology, hard to maintain and do not comply with the upcoming accessibility standards. The discovery aims to build up a backlog of user needs and requirements. This will be followed by a design & development phase to deliver the redesigned microsites to live. It should also be an opportunity to create a more repeatable, templated approach to building microsites for the agency.
 
+## List of product owners
+
+
+Food allergens - Hannah Rose
+Field Ops Inspections - Shaun Gleadle
+Food Chain Information & Collection and Communication of Inspection Results (FCI & CCIR) Inspections - Shaun Gleadle
+Food Hygiene Rating Scheme (FHRS) Digital Badges - Jayne Griffiths (lead), Angela Towers (deputy)
+Helpline and Customer Contact Centre - Chris Simpson / Rachel Growden
+HR & Finance - Lynn Cockerill
+Incident Management - Rebecca Merritt
+Local Authority data - Os Tariq (digital) and Mark Davis (policy)
+Meat Plant Inspections: Statement of Resource (SOR) & Rota - Shaun Gleadle
+Meat Plant Inspections: Timesheeting - Shaun Gleadle
+Register a Food Business (RAFB) - Sally Barber
+Report a Food Problem (RAFP) - Sally Barber
+Safer Food, Better Business (SFBB) - Sandra Cockell
+Scientific Advisory Committees (SAC) Website Redevelopment - Richard Godfrey (Notbinary)
+
+
 
 
