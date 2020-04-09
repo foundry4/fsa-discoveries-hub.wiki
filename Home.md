@@ -4,6 +4,8 @@ This wiki is designed to be a 'home page' to all the discoveries conducted by No
 
 You can also access the [User Research Catalogue](https://docs.google.com/spreadsheets/d/1Dm5gkSQ95VRol1tnRvwu6xMSeU-uet44eKXMYL-HSts/edit#gid=0) - this a single point of reference for all the user research undertaken to date.
 
+The associated Product Owners for each discovery are also listed at the bottom of this page.
+
 ## List of discoveries
 
 Title | Description of service | Aim of discovery 
@@ -27,18 +29,31 @@ Title | Description of service | Aim of discovery
 
 
 Food allergens - Hannah Rose
+
 Field Ops Inspections - Shaun Gleadle
+
 Food Chain Information & Collection and Communication of Inspection Results (FCI & CCIR) Inspections - Shaun Gleadle
+
 Food Hygiene Rating Scheme (FHRS) Digital Badges - Jayne Griffiths (lead), Angela Towers (deputy)
+
 Helpline and Customer Contact Centre - Chris Simpson / Rachel Growden
+
 HR & Finance - Lynn Cockerill
+
 Incident Management - Rebecca Merritt
+
 Local Authority data - Os Tariq (digital) and Mark Davis (policy)
+
 Meat Plant Inspections: Statement of Resource (SOR) & Rota - Shaun Gleadle
+
 Meat Plant Inspections: Timesheeting - Shaun Gleadle
+
 Register a Food Business (RAFB) - Sally Barber
+
 Report a Food Problem (RAFP) - Sally Barber
+
 Safer Food, Better Business (SFBB) - Sandra Cockell
+
 Scientific Advisory Committees (SAC) Website Redevelopment - Richard Godfrey (Notbinary)
 
 
