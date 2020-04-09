@@ -28,33 +28,33 @@ Title | Description of service | Aim of discovery
 ## List of product owners
 
 
-Food allergens - Hannah Rose
+* **Food allergens** - Hannah Rose (FSA)
 
-Field Ops Inspections - Shaun Gleadle
+* **Field Ops Inspections** - Shaun Gleadle (FSA)
 
-Food Chain Information & Collection and Communication of Inspection Results (FCI & CCIR) Inspections - Shaun Gleadle
+* **Food Chain Information & Collection and Communication of Inspection Results (FCI & CCIR) Inspections** - Shaun Gleadle (FSA)
 
-Food Hygiene Rating Scheme (FHRS) Digital Badges - Jayne Griffiths (lead), Angela Towers (deputy)
+* **Food Hygiene Rating Scheme (FHRS) Digital Badges** - Jayne Griffiths (FSA, lead), Angela Towers (FSA, deputy)
 
-Helpline and Customer Contact Centre - Chris Simpson / Rachel Growden
+* **Helpline and Customer Contact Centre** - Chris Simpson / Rachel Growden (FSA)
 
-HR & Finance - Lynn Cockerill
+* **HR & Finance** - Lynn Cockerill (FSA)
 
-Incident Management - Rebecca Merritt
+* **Incident Management** - Rebecca Merritt (FSA)
 
-Local Authority data - Os Tariq (digital) and Mark Davis (policy)
+* **Local Authority data** - Os Tariq (FSA, digital) and Mark Davis (FSA, policy)
 
-Meat Plant Inspections: Statement of Resource (SOR) & Rota - Shaun Gleadle
+* **Meat Plant Inspections: Statement of Resource (SOR) & Rota** - Shaun Gleadle (FSA)
 
-Meat Plant Inspections: Timesheeting - Shaun Gleadle
+* **Meat Plant Inspections: Timesheeting** - Shaun Gleadle (FSA)
 
-Register a Food Business (RAFB) - Sally Barber
+* **Register a Food Business (RAFB)** - Sally Barber (FSA)
 
-Report a Food Problem (RAFP) - Sally Barber
+* **Report a Food Problem (RAFP)** - Sally Barber (FSA)
 
-Safer Food, Better Business (SFBB) - Sandra Cockell
+* **Safer Food, Better Business (SFBB)** - Sandra Cockell (FSA)
 
-Scientific Advisory Committees (SAC) Website Redevelopment - Richard Godfrey (Notbinary)
+* **Scientific Advisory Committees (SAC) Website Redevelopment** - Richard Godfrey (Notbinary)
 
 
 
