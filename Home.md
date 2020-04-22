@@ -38,7 +38,7 @@ Title | Description of service | Aim of discovery
 
 * **Helpline and Customer Contact Centre** - Chris Simpson / Rachel Growden (FSA)
 
-* **HR & Finance** - Lynn Cockerill (FSA)
+* **HR & Finance** - Lynn Cockerill (FSA), Liz Fishley (FSA)
 
 * **Incident Management** - Rebecca Merritt (FSA)
 
